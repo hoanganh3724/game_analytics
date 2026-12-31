@@ -1,6 +1,8 @@
 name: Game Analytics E2E Pipeline
 
 on:
+  workflow_dispatch:
+
   push:
     branches:
       - main
@@ -10,7 +12,10 @@ on:
 
 jobs:
   run_pipeline:
-    runs-on: ubuntu-latest
+        runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Ho_Chi_Minh
+
 
     steps:
       - name: Checkout Repository

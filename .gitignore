@@ -6,3 +6,8 @@ logs/
 profiles.yml
 *.duckdb
 *.duckdb.wal
+dbt_internal_packages/
+token.txt
+dashboard_backup_*/
+đồ án mẫu/
+ảnh/
